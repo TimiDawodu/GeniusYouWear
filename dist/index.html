@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Genius You Wear</title>
+  <link rel="stylesheet" href="storefront.css">
+  <script type="module" src="storefront.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="brand" id="brand"></div>
+    <button class="mobile-menu" type="button" aria-expanded="false" aria-controls="primary">Menu</button>
+    <nav aria-label="Main navigation" id="primary">
+      <a href="#new-products">New Products</a>
+      <details class="shop-department">
+        <summary>Men’s</summary>
+        <div class="submenu shop-menu" id="mens-menu"></div>
+      </details>
+      <details class="shop-department">
+        <summary>Women’s</summary>
+        <div class="submenu shop-menu" id="womens-menu"></div>
+      </details>
+      <details>
+        <summary>Collections</summary>
+        <div class="submenu" id="collections-menu"></div>
+      </details>
+    </nav>
+  </header>
+  <main id="main">
+    <h1 class="sr-only" id="page-title">Genius You Wear</h1>
+    <section class="hero" id="opening" aria-label="Opening campaign"></section>
+    <section class="hero" id="second-campaign" aria-label="Second campaign"></section>
+    <section class="features" id="campaign-features" aria-label="Campaign features"></section>
+    <section class="drop" id="drop">
+      <div class="section-heading">
+        <h2>The Drop</h2>
+        <p id="drop-copy" hidden></p>
+      </div>
+      <div class="drop-looks" id="drop-looks"></div>
+    </section>
+    <section class="catalog" id="new-products">
+      <h2>New Products</h2>
+      <p class="sample-prices" id="products-price-note">Sample prices</p>
+      <div class="products" id="products" aria-describedby="products-price-note"></div>
+    </section>
+    <section class="catalog catalog-streetwear" id="shop-streetwear">
+      <h2>Streetwear</h2>
+      <p class="sample-prices" id="streetwear-products-price-note">Sample prices</p>
+      <div class="products" id="streetwear-products" aria-describedby="streetwear-products-price-note"></div>
+    </section>
+    <section class="features collections" id="collections" aria-label="Collections"></section>
+    <section class="catalog category-section" id="shop-categories" aria-labelledby="category-heading">
+      <h2 id="category-heading">Shop by Category</h2>
+      <div class="features category-grid" id="category-grid"></div>
+    </section>
+    <section class="lookbook" id="lookbook" aria-labelledby="lookbook-heading">
+      <h2 id="lookbook-heading">Lookbook</h2>
+      <div class="lookbook-frame">
+        <div class="lookbook-rail" id="lookbook-rail" tabindex="0" aria-label="Browse looks"></div>
+        <button class="rail-control previous" type="button" aria-label="Previous look" aria-controls="lookbook-rail">←</button>
+        <button class="rail-control next" type="button" aria-label="Next look" aria-controls="lookbook-rail">→</button>
+      </div>
+    </section>
+  </main>
+  <footer class="preview-credit">Preview photography by <a href="https://www.pexels.com/">Pexels</a></footer>
+</body>
+</html>
